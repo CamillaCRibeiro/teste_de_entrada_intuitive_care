@@ -1,0 +1,42 @@
+{
+  "info": {
+    "name": "Despesas ANS API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Listar operadoras",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/operadoras?page=1&limit=20"
+      }
+    },
+    {
+      "name": "Detalhe operadora",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/operadoras/19541931000125"
+      }
+    },
+    {
+      "name": "Despesas operadora",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/operadoras/92693118000160/despesas"
+      }
+    },
+    {
+      "name": "Estatísticas",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/estatisticas"
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+CONTA;REG ANS;VL_SALDO_INICIAL;VL_SALDO_FINAL
+Outras despesas operacionais;123456;1000,00;1500,00
+Despesas com Eventos / Sinistros de assistência médico-hospitalar;123456;5000,00;7500,50
+Receitas diversas;654321;200,00;300,00
+Despesas com Eventos/Sinistros na modalidade procedimento;654321;100,00;250,75

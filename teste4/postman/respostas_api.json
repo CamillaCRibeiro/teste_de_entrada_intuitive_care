@@ -1,0 +1,417 @@
+{
+  "executado_em": "2026-07-22T00:21:58-03:00",
+  "base_url": "http://127.0.0.1:8000",
+  "collection": "Despesas ANS API",
+  "resumo": {
+    "total_requests": 4,
+    "sucesso": 4,
+    "falha": 0
+  },
+  "requests": [
+    {
+      "nome": "Listar operadoras",
+      "method": "GET",
+      "url": "http://127.0.0.1:8000/api/operadoras?page=1&limit=20",
+      "status": 200,
+      "duracao_ms": 178,
+      "ok": true,
+      "resposta": {
+        "data": [
+          {
+            "registro_ans": "419761",
+            "cnpj": "19541931000125",
+            "razao_social": "18 DE JULHO ADMINISTRADORA DE BENEFÃCIOS LTDA",
+            "modalidade": "Administradora de BenefÃ­cios",
+            "uf": "MG",
+            "data_registro_ans": "2015-05-19"
+          },
+          {
+            "registro_ans": "421545",
+            "cnpj": "22869997000153",
+            "razao_social": "2B ODONTOLOGIA OPERADORA DE PLANOS ODONTOLÃGICOS LTDA",
+            "modalidade": "Odontologia de Grupo",
+            "uf": "SP",
+            "data_registro_ans": "2019-06-13"
+          },
+          {
+            "registro_ans": "421421",
+            "cnpj": "27452545000195",
+            "razao_social": "2CARE OPERADORA DE SAÃDE LTDA.",
+            "modalidade": "Medicina de Grupo",
+            "uf": "SP",
+            "data_registro_ans": "2018-10-09"
+          },
+          {
+            "registro_ans": "418030",
+            "cnpj": "13138885000131",
+            "razao_social": "A.P.S. ADMINISTRADORA DE BENEFÃCOS LTDA.",
+            "modalidade": "Administradora de BenefÃ­cios",
+            "uf": "SP",
+            "data_registro_ans": "2011-05-05"
+          },
+          {
+            "registro_ans": "314668",
+            "cnpj": "17505793000101",
+            "razao_social": "ABERTTA SAÃDE - ASSOCIAÃÃO BENEFICENTE DOS EMPREGADOS DA ARCELORMITTAL NO BRASIL",
+            "modalidade": "AutogestÃ£o",
+            "uf": "MG",
+            "data_registro_ans": "1998-12-28"
+          },
+          {
+            "registro_ans": "419621",
+            "cnpj": "17687511000126",
+            "razao_social": "ABPLUS ADMINISTRADORA DE BENEFÃCIOS LTDA.",
+            "modalidade": "Administradora de BenefÃ­cios",
+            "uf": "RJ",
+            "data_registro_ans": "2014-11-13"
+          },
+          {
+            "registro_ans": "418901",
+            "cnpj": "10458298000131",
+            "razao_social": "AD SALUTE ADMINISTRADORA DE BENEFÃCIOS LTDA",
+            "modalidade": "Administradora de BenefÃ­cios",
+            "uf": "RJ",
+            "data_registro_ans": "2013-06-13"
+          },
+          {
+            "registro_ans": "424293",
+            "cnpj": "58280182000181",
+            "razao_social": "ADC ADMINISTRADORA DE BENEFICIOS LTDA",
+            "modalidade": "Administradora de BenefÃ­cios",
+            "uf": "SP",
+            "data_registro_ans": "2025-01-27"
+          },
+          {
+            "registro_ans": "421553",
+            "cnpj": "28315826000169",
+            "razao_social": "ADM LIFE - ADMINISTRADORA DE BENEFÃCIOS LTDA.",
+            "modalidade": "Administradora de BenefÃ­cios",
+            "uf": "SP",
+            "data_registro_ans": "2019-01-09"
+          },
+          {
+            "registro_ans": "416932",
+            "cnpj": "07867825000157",
+            "razao_social": "ADMSERV BENEFÃCIOS E SERVIÃOS LTDA",
+            "modalidade": "Administradora de BenefÃ­cios",
+            "uf": "SP",
+            "data_registro_ans": "2009-03-30"
+          },
+          {
+            "registro_ans": "422347",
+            "cnpj": "37201454000130",
+            "razao_social": "ADRESS ADMINISTRADORA DE BENEFICIOS LTDA",
+            "modalidade": "Administradora de BenefÃ­cios",
+            "uf": "RJ",
+            "data_registro_ans": "2020-09-03"
+          },
+          {
+            "registro_ans": "335657",
+            "cnpj": "02041808000142",
+            "razao_social": "ADVANCE PLANOS DE SAÃDE LTDA",
+            "modalidade": "Medicina de Grupo",
+            "uf": "SP",
+            "data_registro_ans": "1998-12-28"
+          },
+          {
+            "registro_ans": "413283",
+            "cnpj": "03694367000140",
+            "razao_social": "AESP ODONTO ASSISTÃNCIA ODONTOLÃGICA S/S LTDA EPP",
+            "modalidade": "Odontologia de Grupo",
+            "uf": "SP",
+            "data_registro_ans": "2001-03-07"
+          },
+          {
+            "registro_ans": "417424",
+            "cnpj": "11158465000191",
+            "razao_social": "AFFIX ADMINISTRADORA DE BENEFÃCIOS LTDA",
+            "modalidade": "Administradora de BenefÃ­cios",
+            "uf": "SP",
+            "data_registro_ans": "2010-07-16"
+          },
+          {
+            "registro_ans": "368920",
+            "cnpj": "20320487000105",
+            "razao_social": "AGROS - INSTITUTO UFV DE SEGURIDADE SOCIAL",
+            "modalidade": "AutogestÃ£o",
+            "uf": "MG",
+            "data_registro_ans": "1998-12-18"
+          },
+          {
+            "registro_ans": "424285",
+            "cnpj": "57522360000170",
+            "razao_social": "AIRES OPERADORA DE SAUDE LTDA",
+            "modalidade": "Medicina de Grupo",
+            "uf": "PE",
+            "data_registro_ans": "2024-12-16"
+          },
+          {
+            "registro_ans": "417742",
+            "cnpj": "10387254000168",
+            "razao_social": "ALACORÃ CASF ASSOCIAÃÃO CLUBE DE BENEFICIOS PESSOAIS E EMPRESARIAIS",
+            "modalidade": "Administradora de BenefÃ­cios",
+            "uf": "RJ",
+            "data_registro_ans": "2010-12-20"
+          },
+          {
+            "registro_ans": "421928",
+            "cnpj": "34266553000102",
+            "razao_social": "ALICE OPERADORA LTDA.",
+            "modalidade": "Medicina de Grupo",
+            "uf": "SP",
+            "data_registro_ans": "2019-11-01"
+          },
+          {
+            "registro_ans": "417289",
+            "cnpj": "07674593000110",
+            "razao_social": "ALL CARE ADMINISTRADORA DE BENEFÃCIOS SÃO PAULO LTDA",
+            "modalidade": "Administradora de BenefÃ­cios",
+            "uf": "SP",
+            "data_registro_ans": "2010-05-14"
+          },
+          {
+            "registro_ans": "417459",
+            "cnpj": "11165556000154",
+            "razao_social": "ALLCARE ADMINISTRADORA DE BENEFÃCIOS EM SAÃDE LTDA.",
+            "modalidade": "Administradora de BenefÃ­cios",
+            "uf": "DF",
+            "data_registro_ans": "2010-07-16"
+          }
+        ],
+        "page": 1,
+        "limit": 20,
+        "total": 1114,
+        "total_pages": 56
+      },
+      "erro": null
+    },
+    {
+      "nome": "Detalhe operadora",
+      "method": "GET",
+      "url": "http://127.0.0.1:8000/api/operadoras/19541931000125",
+      "status": 200,
+      "duracao_ms": 49,
+      "ok": true,
+      "resposta": {
+        "registro_ans": "419761",
+        "cnpj": "19541931000125",
+        "razao_social": "18 DE JULHO ADMINISTRADORA DE BENEFÃCIOS LTDA",
+        "modalidade": "Administradora de BenefÃ­cios",
+        "uf": "MG",
+        "data_registro_ans": "2015-05-19"
+      },
+      "erro": null
+    },
+    {
+      "nome": "Despesas operadora",
+      "method": "GET",
+      "url": "http://127.0.0.1:8000/api/operadoras/92693118000160/despesas",
+      "status": 200,
+      "duracao_ms": 62,
+      "ok": true,
+      "resposta": {
+        "cnpj": "92693118000160",
+        "despesas": [
+          {
+            "ano": 2025,
+            "trimestre": 3,
+            "valor_despesas": 13269758735.58
+          },
+          {
+            "ano": 2025,
+            "trimestre": 4,
+            "valor_despesas": 13120737050.48
+          },
+          {
+            "ano": 2026,
+            "trimestre": 1,
+            "valor_despesas": 12581903945.43
+          }
+        ]
+      },
+      "erro": null
+    },
+    {
+      "nome": "Estatísticas",
+      "method": "GET",
+      "url": "http://127.0.0.1:8000/api/estatisticas",
+      "status": 200,
+      "duracao_ms": 118,
+      "ok": true,
+      "resposta": {
+        "total_despesas": 293576538543.47,
+        "media_geral": 128087495.0,
+        "distribuicao_por_uf": [
+          {
+            "uf": "SP",
+            "total": 106893582999.96,
+            "qtd_operadoras": 327
+          },
+          {
+            "uf": "RJ",
+            "total": 75815584524.61,
+            "qtd_operadoras": 71
+          },
+          {
+            "uf": "MG",
+            "total": 17867273813.79,
+            "qtd_operadoras": 110
+          },
+          {
+            "uf": "DF",
+            "total": 17190623333.21,
+            "qtd_operadoras": 19
+          },
+          {
+            "uf": "CE",
+            "total": 14639897003.13,
+            "qtd_operadoras": 18
+          },
+          {
+            "uf": "PR",
+            "total": 13987919232.53,
+            "qtd_operadoras": 49
+          },
+          {
+            "uf": "RS",
+            "total": 10417293606.33,
+            "qtd_operadoras": 53
+          },
+          {
+            "uf": "SC",
+            "total": 7629229023.21,
+            "qtd_operadoras": 32
+          },
+          {
+            "uf": "GO",
+            "total": 6040881495.36,
+            "qtd_operadoras": 25
+          },
+          {
+            "uf": "ES",
+            "total": 5258810145.9,
+            "qtd_operadoras": 22
+          },
+          {
+            "uf": "PE",
+            "total": 2881223923.39,
+            "qtd_operadoras": 17
+          },
+          {
+            "uf": "MT",
+            "total": 2385709403.34,
+            "qtd_operadoras": 9
+          },
+          {
+            "uf": "MS",
+            "total": 2243309582.18,
+            "qtd_operadoras": 11
+          },
+          {
+            "uf": "PA",
+            "total": 1664816943.46,
+            "qtd_operadoras": 11
+          },
+          {
+            "uf": "PI",
+            "total": 1380068877.26,
+            "qtd_operadoras": 5
+          },
+          {
+            "uf": "PB",
+            "total": 1366709807.86,
+            "qtd_operadoras": 14
+          },
+          {
+            "uf": "BA",
+            "total": 1254831301.93,
+            "qtd_operadoras": 29
+          },
+          {
+            "uf": "RN",
+            "total": 1127631738.44,
+            "qtd_operadoras": 9
+          },
+          {
+            "uf": "AL",
+            "total": 1126965945.28,
+            "qtd_operadoras": 11
+          },
+          {
+            "uf": "SE",
+            "total": 701746011.13,
+            "qtd_operadoras": 10
+          },
+          {
+            "uf": "RO",
+            "total": 577334997.38,
+            "qtd_operadoras": 10
+          },
+          {
+            "uf": "AM",
+            "total": 443986744.62,
+            "qtd_operadoras": 6
+          },
+          {
+            "uf": "TO",
+            "total": 304880247.22,
+            "qtd_operadoras": 4
+          },
+          {
+            "uf": "MA",
+            "total": 214901980.12,
+            "qtd_operadoras": 4
+          },
+          {
+            "uf": "AC",
+            "total": 157440858.43,
+            "qtd_operadoras": 2
+          },
+          {
+            "uf": "AP",
+            "total": 3743141.54,
+            "qtd_operadoras": 2
+          },
+          {
+            "uf": "RR",
+            "total": 141861.86,
+            "qtd_operadoras": 1
+          }
+        ],
+        "top_5_operadoras": [
+          {
+            "cnpj": "92693118000160",
+            "razao_social": "BRADESCO SAÃDE S.A.",
+            "uf": "RJ",
+            "total_despesas": 38972399731.49
+          },
+          {
+            "cnpj": "29309127000179",
+            "razao_social": "AMIL ASSISTÃNCIA MÃDICA INTERNACIONAL S.A.",
+            "uf": "SP",
+            "total_despesas": 21543647594.32
+          },
+          {
+            "cnpj": "01685053000156",
+            "razao_social": "SUL AMERICA COMPANHIA DE SEGURO SAÃDE",
+            "uf": "RJ",
+            "total_despesas": 21420811364.32
+          },
+          {
+            "cnpj": "02812468000106",
+            "razao_social": "UNIMED CNU - COOPERATIVA CENTRAL",
+            "uf": "SP",
+            "total_despesas": 9280136546.03
+          },
+          {
+            "cnpj": "63554067000198",
+            "razao_social": "HAPVIDA ASSISTENCIA MEDICA S.A.",
+            "uf": "CE",
+            "total_despesas": 8821182422.15
+          }
+        ]
+      },
+      "erro": null
+    }
+  ]
+}
